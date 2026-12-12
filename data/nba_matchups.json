@@ -1,18 +1,6 @@
 {
-  "updated_utc": "2026-12-11T07:36:33.529737+00:00",
+  "updated_utc": "2026-12-12T07:37:59.733686+00:00",
   "upcoming_matchups": {
-    "BOS": {
-      "opponent": "SA",
-      "home_away": "home",
-      "game_date": "2026-12-12T01:00Z",
-      "event_id": "401909456"
-    },
-    "SA": {
-      "opponent": "BOS",
-      "home_away": "away",
-      "game_date": "2026-12-12T01:00Z",
-      "event_id": "401909456"
-    },
     "MEM": {
       "opponent": "MIL",
       "home_away": "home",
@@ -115,6 +103,12 @@
       "game_date": "2026-12-13T20:00Z",
       "event_id": "401910098"
     },
+    "BOS": {
+      "opponent": "BKN",
+      "home_away": "away",
+      "game_date": "2026-12-13T20:00Z",
+      "event_id": "401910098"
+    },
     "OKC": {
       "opponent": "TOR",
       "home_away": "home",
@@ -151,6 +145,12 @@
       "game_date": "2026-12-13T23:00Z",
       "event_id": "401910101"
     },
+    "SA": {
+      "opponent": "LAC",
+      "home_away": "home",
+      "game_date": "2026-12-14T00:00Z",
+      "event_id": "401910102"
+    },
     "LAC": {
       "opponent": "SA",
       "home_away": "away",
@@ -183,79 +183,79 @@
     }
   },
   "window_days": 21,
-  "games_found": 129,
+  "games_found": 121,
   "teams": {
     "ATL": {
-      "games": 8,
-      "pace_proxy": 98.44,
-      "defensive_rating_proxy": 105.09,
-      "opponent_missed_fg_per_game": 48.25,
-      "opponent_offensive_rebounds_per_game": 11.5,
-      "team_defensive_rebounds_per_game": 33.38
+      "games": 7,
+      "pace_proxy": 98.67,
+      "defensive_rating_proxy": 105.79,
+      "opponent_missed_fg_per_game": 47.14,
+      "opponent_offensive_rebounds_per_game": 10.29,
+      "team_defensive_rebounds_per_game": 33.71
     },
     "BKN": {
-      "games": 9,
-      "pace_proxy": 98.08,
-      "defensive_rating_proxy": 115.46,
-      "opponent_missed_fg_per_game": 45.44,
-      "opponent_offensive_rebounds_per_game": 12.56,
-      "team_defensive_rebounds_per_game": 31.11
+      "games": 8,
+      "pace_proxy": 98.03,
+      "defensive_rating_proxy": 115.55,
+      "opponent_missed_fg_per_game": 45.88,
+      "opponent_offensive_rebounds_per_game": 12.62,
+      "team_defensive_rebounds_per_game": 31.5
     },
     "BOS": {
-      "games": 9,
-      "pace_proxy": 97.94,
-      "defensive_rating_proxy": 103.52,
-      "opponent_missed_fg_per_game": 48.67,
-      "opponent_offensive_rebounds_per_game": 12.22,
-      "team_defensive_rebounds_per_game": 32.11
+      "games": 10,
+      "pace_proxy": 97.31,
+      "defensive_rating_proxy": 102.33,
+      "opponent_missed_fg_per_game": 48.5,
+      "opponent_offensive_rebounds_per_game": 11.5,
+      "team_defensive_rebounds_per_game": 32.5
     },
     "CHA": {
-      "games": 8,
-      "pace_proxy": 94.61,
-      "defensive_rating_proxy": 117.9,
+      "games": 7,
+      "pace_proxy": 94.29,
+      "defensive_rating_proxy": 118.37,
       "opponent_missed_fg_per_game": 41.0,
-      "opponent_offensive_rebounds_per_game": 9.75,
-      "team_defensive_rebounds_per_game": 27.5
+      "opponent_offensive_rebounds_per_game": 10.29,
+      "team_defensive_rebounds_per_game": 27.29
     },
     "CHI": {
-      "games": 9,
-      "pace_proxy": 99.25,
-      "defensive_rating_proxy": 114.0,
-      "opponent_missed_fg_per_game": 47.11,
-      "opponent_offensive_rebounds_per_game": 12.44,
-      "team_defensive_rebounds_per_game": 29.78
+      "games": 8,
+      "pace_proxy": 99.31,
+      "defensive_rating_proxy": 115.85,
+      "opponent_missed_fg_per_game": 46.75,
+      "opponent_offensive_rebounds_per_game": 12.62,
+      "team_defensive_rebounds_per_game": 29.38
     },
     "CLE": {
-      "games": 8,
-      "pace_proxy": 101.19,
-      "defensive_rating_proxy": 120.13,
-      "opponent_missed_fg_per_game": 43.62,
-      "opponent_offensive_rebounds_per_game": 11.38,
-      "team_defensive_rebounds_per_game": 28.38
+      "games": 7,
+      "pace_proxy": 100.17,
+      "defensive_rating_proxy": 121.6,
+      "opponent_missed_fg_per_game": 43.29,
+      "opponent_offensive_rebounds_per_game": 11.71,
+      "team_defensive_rebounds_per_game": 27.29
     },
     "DAL": {
       "games": 8,
-      "pace_proxy": 100.46,
-      "defensive_rating_proxy": 109.24,
+      "pace_proxy": 100.39,
+      "defensive_rating_proxy": 109.31,
       "opponent_missed_fg_per_game": 48.38,
       "opponent_offensive_rebounds_per_game": 14.38,
       "team_defensive_rebounds_per_game": 30.62
     },
     "DEN": {
-      "games": 9,
-      "pace_proxy": 102.06,
-      "defensive_rating_proxy": 118.39,
-      "opponent_missed_fg_per_game": 45.11,
-      "opponent_offensive_rebounds_per_game": 11.0,
-      "team_defensive_rebounds_per_game": 31.0
+      "games": 8,
+      "pace_proxy": 102.03,
+      "defensive_rating_proxy": 118.04,
+      "opponent_missed_fg_per_game": 46.12,
+      "opponent_offensive_rebounds_per_game": 11.25,
+      "team_defensive_rebounds_per_game": 31.25
     },
     "DET": {
-      "games": 9,
-      "pace_proxy": 95.93,
-      "defensive_rating_proxy": 104.78,
-      "opponent_missed_fg_per_game": 45.67,
-      "opponent_offensive_rebounds_per_game": 13.33,
-      "team_defensive_rebounds_per_game": 28.0
+      "games": 8,
+      "pace_proxy": 96.9,
+      "defensive_rating_proxy": 102.99,
+      "opponent_missed_fg_per_game": 47.0,
+      "opponent_offensive_rebounds_per_game": 13.75,
+      "team_defensive_rebounds_per_game": 28.62
     },
     "GS": {
       "games": 7,
@@ -266,20 +266,20 @@
       "team_defensive_rebounds_per_game": 32.29
     },
     "HOU": {
-      "games": 8,
-      "pace_proxy": 98.69,
-      "defensive_rating_proxy": 110.81,
-      "opponent_missed_fg_per_game": 47.88,
-      "opponent_offensive_rebounds_per_game": 10.75,
-      "team_defensive_rebounds_per_game": 32.12
+      "games": 7,
+      "pace_proxy": 98.16,
+      "defensive_rating_proxy": 108.08,
+      "opponent_missed_fg_per_game": 49.14,
+      "opponent_offensive_rebounds_per_game": 11.29,
+      "team_defensive_rebounds_per_game": 32.43
     },
     "IND": {
-      "games": 9,
-      "pace_proxy": 101.61,
-      "defensive_rating_proxy": 111.71,
-      "opponent_missed_fg_per_game": 48.0,
-      "opponent_offensive_rebounds_per_game": 10.0,
-      "team_defensive_rebounds_per_game": 33.89
+      "games": 8,
+      "pace_proxy": 100.77,
+      "defensive_rating_proxy": 110.91,
+      "opponent_missed_fg_per_game": 47.88,
+      "opponent_offensive_rebounds_per_game": 10.62,
+      "team_defensive_rebounds_per_game": 33.0
     },
     "LAC": {
       "games": 9,
@@ -290,17 +290,17 @@
       "team_defensive_rebounds_per_game": 31.67
     },
     "LAL": {
-      "games": 8,
-      "pace_proxy": 98.93,
-      "defensive_rating_proxy": 108.28,
-      "opponent_missed_fg_per_game": 47.25,
-      "opponent_offensive_rebounds_per_game": 13.75,
-      "team_defensive_rebounds_per_game": 30.0
+      "games": 7,
+      "pace_proxy": 99.57,
+      "defensive_rating_proxy": 108.01,
+      "opponent_missed_fg_per_game": 47.0,
+      "opponent_offensive_rebounds_per_game": 13.43,
+      "team_defensive_rebounds_per_game": 30.57
     },
     "MEM": {
       "games": 9,
-      "pace_proxy": 96.37,
-      "defensive_rating_proxy": 106.14,
+      "pace_proxy": 96.32,
+      "defensive_rating_proxy": 106.2,
       "opponent_missed_fg_per_game": 47.0,
       "opponent_offensive_rebounds_per_game": 11.67,
       "team_defensive_rebounds_per_game": 33.11
@@ -330,12 +330,12 @@
       "team_defensive_rebounds_per_game": 32.78
     },
     "NO": {
-      "games": 9,
-      "pace_proxy": 103.91,
-      "defensive_rating_proxy": 112.68,
-      "opponent_missed_fg_per_game": 49.44,
-      "opponent_offensive_rebounds_per_game": 14.11,
-      "team_defensive_rebounds_per_game": 32.0
+      "games": 8,
+      "pace_proxy": 104.12,
+      "defensive_rating_proxy": 111.35,
+      "opponent_missed_fg_per_game": 50.25,
+      "opponent_offensive_rebounds_per_game": 14.5,
+      "team_defensive_rebounds_per_game": 32.25
     },
     "NY": {
       "games": 9,
@@ -346,20 +346,20 @@
       "team_defensive_rebounds_per_game": 31.0
     },
     "OKC": {
-      "games": 9,
-      "pace_proxy": 98.71,
-      "defensive_rating_proxy": 117.07,
-      "opponent_missed_fg_per_game": 47.78,
-      "opponent_offensive_rebounds_per_game": 12.89,
-      "team_defensive_rebounds_per_game": 31.11
+      "games": 8,
+      "pace_proxy": 98.28,
+      "defensive_rating_proxy": 117.02,
+      "opponent_missed_fg_per_game": 47.38,
+      "opponent_offensive_rebounds_per_game": 12.88,
+      "team_defensive_rebounds_per_game": 30.88
     },
     "ORL": {
-      "games": 8,
-      "pace_proxy": 94.75,
-      "defensive_rating_proxy": 109.58,
-      "opponent_missed_fg_per_game": 45.5,
-      "opponent_offensive_rebounds_per_game": 9.88,
-      "team_defensive_rebounds_per_game": 32.88
+      "games": 7,
+      "pace_proxy": 94.14,
+      "defensive_rating_proxy": 109.2,
+      "opponent_missed_fg_per_game": 45.14,
+      "opponent_offensive_rebounds_per_game": 9.43,
+      "team_defensive_rebounds_per_game": 33.43
     },
     "PHI": {
       "games": 9,
@@ -370,12 +370,12 @@
       "team_defensive_rebounds_per_game": 31.33
     },
     "PHX": {
-      "games": 9,
-      "pace_proxy": 98.58,
-      "defensive_rating_proxy": 114.05,
-      "opponent_missed_fg_per_game": 47.56,
-      "opponent_offensive_rebounds_per_game": 14.33,
-      "team_defensive_rebounds_per_game": 30.11
+      "games": 8,
+      "pace_proxy": 98.84,
+      "defensive_rating_proxy": 115.22,
+      "opponent_missed_fg_per_game": 47.38,
+      "opponent_offensive_rebounds_per_game": 14.0,
+      "team_defensive_rebounds_per_game": 29.62
     },
     "POR": {
       "games": 9,
@@ -386,44 +386,44 @@
       "team_defensive_rebounds_per_game": 33.89
     },
     "SA": {
-      "games": 9,
-      "pace_proxy": 99.86,
-      "defensive_rating_proxy": 107.71,
-      "opponent_missed_fg_per_game": 51.44,
-      "opponent_offensive_rebounds_per_game": 12.78,
-      "team_defensive_rebounds_per_game": 35.11
+      "games": 10,
+      "pace_proxy": 99.04,
+      "defensive_rating_proxy": 107.2,
+      "opponent_missed_fg_per_game": 52.7,
+      "opponent_offensive_rebounds_per_game": 13.2,
+      "team_defensive_rebounds_per_game": 35.8
     },
     "SAC": {
-      "games": 9,
-      "pace_proxy": 98.94,
-      "defensive_rating_proxy": 114.63,
-      "opponent_missed_fg_per_game": 48.0,
-      "opponent_offensive_rebounds_per_game": 13.78,
-      "team_defensive_rebounds_per_game": 30.44
+      "games": 8,
+      "pace_proxy": 99.56,
+      "defensive_rating_proxy": 114.86,
+      "opponent_missed_fg_per_game": 49.12,
+      "opponent_offensive_rebounds_per_game": 14.38,
+      "team_defensive_rebounds_per_game": 30.75
     },
     "TOR": {
-      "games": 8,
-      "pace_proxy": 97.17,
-      "defensive_rating_proxy": 114.67,
-      "opponent_missed_fg_per_game": 41.0,
-      "opponent_offensive_rebounds_per_game": 10.25,
-      "team_defensive_rebounds_per_game": 27.5
+      "games": 7,
+      "pace_proxy": 98.45,
+      "defensive_rating_proxy": 114.53,
+      "opponent_missed_fg_per_game": 40.57,
+      "opponent_offensive_rebounds_per_game": 10.29,
+      "team_defensive_rebounds_per_game": 27.14
     },
     "UTAH": {
-      "games": 9,
-      "pace_proxy": 101.29,
-      "defensive_rating_proxy": 111.64,
-      "opponent_missed_fg_per_game": 48.89,
-      "opponent_offensive_rebounds_per_game": 12.33,
-      "team_defensive_rebounds_per_game": 32.44
+      "games": 8,
+      "pace_proxy": 101.89,
+      "defensive_rating_proxy": 111.21,
+      "opponent_missed_fg_per_game": 48.75,
+      "opponent_offensive_rebounds_per_game": 12.0,
+      "team_defensive_rebounds_per_game": 32.25
     },
     "WSH": {
-      "games": 8,
-      "pace_proxy": 98.25,
-      "defensive_rating_proxy": 113.83,
-      "opponent_missed_fg_per_game": 48.5,
-      "opponent_offensive_rebounds_per_game": 10.0,
-      "team_defensive_rebounds_per_game": 35.62
+      "games": 7,
+      "pace_proxy": 98.17,
+      "defensive_rating_proxy": 116.49,
+      "opponent_missed_fg_per_game": 48.14,
+      "opponent_offensive_rebounds_per_game": 10.14,
+      "team_defensive_rebounds_per_game": 35.71
     }
   },
   "errors": [],
