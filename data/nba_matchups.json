@@ -1,161 +1,11 @@
 {
-  "updated_utc": "2026-12-16T22:43:02.769592+00:00",
+  "updated_utc": "2026-12-17T19:43:03.081143+00:00",
   "upcoming_matchups": {
-    "BOS": {
-      "opponent": "WSH",
-      "home_away": "home",
-      "game_date": "2026-12-17T00:00Z",
-      "event_id": "401910117"
-    },
-    "WSH": {
-      "opponent": "BOS",
-      "home_away": "away",
-      "game_date": "2026-12-17T00:00Z",
-      "event_id": "401910117"
-    },
-    "CHA": {
-      "opponent": "LAC",
-      "home_away": "home",
-      "game_date": "2026-12-17T00:00Z",
-      "event_id": "401910118"
-    },
-    "LAC": {
-      "opponent": "CHA",
-      "home_away": "away",
-      "game_date": "2026-12-17T00:00Z",
-      "event_id": "401910118"
-    },
-    "DET": {
-      "opponent": "PHX",
-      "home_away": "home",
-      "game_date": "2026-12-17T00:00Z",
-      "event_id": "401910119"
-    },
-    "PHX": {
-      "opponent": "DET",
-      "home_away": "away",
-      "game_date": "2026-12-17T00:00Z",
-      "event_id": "401910119"
-    },
     "IND": {
-      "opponent": "GS",
+      "opponent": "POR",
       "home_away": "home",
-      "game_date": "2026-12-17T00:00Z",
-      "event_id": "401910120"
-    },
-    "GS": {
-      "opponent": "IND",
-      "home_away": "away",
-      "game_date": "2026-12-17T00:00Z",
-      "event_id": "401910120"
-    },
-    "ORL": {
-      "opponent": "CLE",
-      "home_away": "home",
-      "game_date": "2026-12-17T00:00Z",
-      "event_id": "401910121"
-    },
-    "CLE": {
-      "opponent": "ORL",
-      "home_away": "away",
-      "game_date": "2026-12-17T00:00Z",
-      "event_id": "401910121"
-    },
-    "BKN": {
-      "opponent": "DAL",
-      "home_away": "home",
-      "game_date": "2026-12-17T00:30Z",
-      "event_id": "401910122"
-    },
-    "DAL": {
-      "opponent": "BKN",
-      "home_away": "away",
-      "game_date": "2026-12-17T00:30Z",
-      "event_id": "401910122"
-    },
-    "TOR": {
-      "opponent": "SA",
-      "home_away": "home",
-      "game_date": "2026-12-17T00:30Z",
-      "event_id": "401910123"
-    },
-    "SA": {
-      "opponent": "TOR",
-      "home_away": "away",
-      "game_date": "2026-12-17T00:30Z",
-      "event_id": "401910123"
-    },
-    "CHI": {
-      "opponent": "UTAH",
-      "home_away": "home",
-      "game_date": "2026-12-17T01:00Z",
-      "event_id": "401910124"
-    },
-    "UTAH": {
-      "opponent": "CHI",
-      "home_away": "away",
-      "game_date": "2026-12-17T01:00Z",
-      "event_id": "401910124"
-    },
-    "MEM": {
-      "opponent": "MIA",
-      "home_away": "home",
-      "game_date": "2026-12-17T01:00Z",
-      "event_id": "401910125"
-    },
-    "MIA": {
-      "opponent": "MEM",
-      "home_away": "away",
-      "game_date": "2026-12-17T01:00Z",
-      "event_id": "401910125"
-    },
-    "NO": {
-      "opponent": "NY",
-      "home_away": "home",
-      "game_date": "2026-12-17T01:00Z",
-      "event_id": "401910126"
-    },
-    "NY": {
-      "opponent": "NO",
-      "home_away": "away",
-      "game_date": "2026-12-17T01:00Z",
-      "event_id": "401910126"
-    },
-    "OKC": {
-      "opponent": "SAC",
-      "home_away": "home",
-      "game_date": "2026-12-17T01:00Z",
-      "event_id": "401910127"
-    },
-    "SAC": {
-      "opponent": "OKC",
-      "home_away": "away",
-      "game_date": "2026-12-17T01:00Z",
-      "event_id": "401910127"
-    },
-    "HOU": {
-      "opponent": "MIL",
-      "home_away": "home",
-      "game_date": "2026-12-17T01:30Z",
-      "event_id": "401910128"
-    },
-    "MIL": {
-      "opponent": "HOU",
-      "home_away": "away",
-      "game_date": "2026-12-17T01:30Z",
-      "event_id": "401910128"
-    },
-    "MIN": {
-      "opponent": "LAL",
-      "home_away": "home",
-      "game_date": "2026-12-17T02:30Z",
-      "event_id": "401910129"
-    },
-    "LAL": {
-      "opponent": "MIN",
-      "home_away": "away",
-      "game_date": "2026-12-17T02:30Z",
-      "event_id": "401910129"
+      "game_date": "2026-12-18T00:00Z",
+      "event_id": "401910130"
     },
     "POR": {
       "opponent": "IND",
@@ -166,6 +16,12 @@
     "PHI": {
       "opponent": "DAL",
       "home_away": "home",
+      "game_date": "2026-12-18T00:00Z",
+      "event_id": "401910131"
+    },
+    "DAL": {
+      "opponent": "PHI",
+      "home_away": "away",
       "game_date": "2026-12-18T00:00Z",
       "event_id": "401910131"
     },
@@ -180,10 +36,154 @@
       "home_away": "away",
       "game_date": "2026-12-18T02:00Z",
       "event_id": "401910132"
+    },
+    "CHA": {
+      "opponent": "OKC",
+      "home_away": "home",
+      "game_date": "2026-12-19T00:00Z",
+      "event_id": "401910133"
+    },
+    "OKC": {
+      "opponent": "CHA",
+      "home_away": "away",
+      "game_date": "2026-12-19T00:00Z",
+      "event_id": "401910133"
+    },
+    "WSH": {
+      "opponent": "NY",
+      "home_away": "home",
+      "game_date": "2026-12-19T00:00Z",
+      "event_id": "401910135"
+    },
+    "NY": {
+      "opponent": "WSH",
+      "home_away": "away",
+      "game_date": "2026-12-19T00:00Z",
+      "event_id": "401910135"
+    },
+    "TOR": {
+      "opponent": "GS",
+      "home_away": "home",
+      "game_date": "2026-12-19T00:00Z",
+      "event_id": "401910139"
+    },
+    "GS": {
+      "opponent": "TOR",
+      "home_away": "away",
+      "game_date": "2026-12-19T00:00Z",
+      "event_id": "401910139"
+    },
+    "BOS": {
+      "opponent": "UTAH",
+      "home_away": "home",
+      "game_date": "2026-12-19T00:30Z",
+      "event_id": "401910136"
+    },
+    "UTAH": {
+      "opponent": "BOS",
+      "home_away": "away",
+      "game_date": "2026-12-19T00:30Z",
+      "event_id": "401910136"
+    },
+    "BKN": {
+      "opponent": "ORL",
+      "home_away": "home",
+      "game_date": "2026-12-19T00:30Z",
+      "event_id": "401910137"
+    },
+    "ORL": {
+      "opponent": "BKN",
+      "home_away": "away",
+      "game_date": "2026-12-19T00:30Z",
+      "event_id": "401910137"
+    },
+    "DET": {
+      "opponent": "CLE",
+      "home_away": "home",
+      "game_date": "2026-12-19T00:30Z",
+      "event_id": "401910138"
+    },
+    "CLE": {
+      "opponent": "DET",
+      "home_away": "away",
+      "game_date": "2026-12-19T00:30Z",
+      "event_id": "401910138"
+    },
+    "MIA": {
+      "opponent": "LAC",
+      "home_away": "home",
+      "game_date": "2026-12-19T01:00Z",
+      "event_id": "401910134"
+    },
+    "LAC": {
+      "opponent": "MIA",
+      "home_away": "away",
+      "game_date": "2026-12-19T01:00Z",
+      "event_id": "401910134"
+    },
+    "MEM": {
+      "opponent": "HOU",
+      "home_away": "home",
+      "game_date": "2026-12-19T01:00Z",
+      "event_id": "401910140"
+    },
+    "HOU": {
+      "opponent": "MEM",
+      "home_away": "away",
+      "game_date": "2026-12-19T01:00Z",
+      "event_id": "401910140"
+    },
+    "MIL": {
+      "opponent": "PHX",
+      "home_away": "home",
+      "game_date": "2026-12-19T01:00Z",
+      "event_id": "401910141"
+    },
+    "PHX": {
+      "opponent": "MIL",
+      "home_away": "away",
+      "game_date": "2026-12-19T01:00Z",
+      "event_id": "401910141"
+    },
+    "MIN": {
+      "opponent": "LAL",
+      "home_away": "home",
+      "game_date": "2026-12-19T01:00Z",
+      "event_id": "401910142"
+    },
+    "LAL": {
+      "opponent": "MIN",
+      "home_away": "away",
+      "game_date": "2026-12-19T01:00Z",
+      "event_id": "401910142"
+    },
+    "NO": {
+      "opponent": "SAC",
+      "home_away": "home",
+      "game_date": "2026-12-19T01:00Z",
+      "event_id": "401910143"
+    },
+    "SAC": {
+      "opponent": "NO",
+      "home_away": "away",
+      "game_date": "2026-12-19T01:00Z",
+      "event_id": "401910143"
+    },
+    "SA": {
+      "opponent": "CHI",
+      "home_away": "home",
+      "game_date": "2026-12-19T01:00Z",
+      "event_id": "401910144"
+    },
+    "CHI": {
+      "opponent": "SA",
+      "home_away": "away",
+      "game_date": "2026-12-19T01:00Z",
+      "event_id": "401910144"
     }
   },
   "window_days": 21,
-  "games_found": 122,
+  "games_found": 126,
   "teams": {
     "ATL": {
       "games": 8,
@@ -195,51 +195,51 @@
     },
     "BKN": {
       "games": 9,
-      "pace_proxy": 97.25,
-      "defensive_rating_proxy": 112.69,
-      "opponent_missed_fg_per_game": 45.44,
-      "opponent_offensive_rebounds_per_game": 12.0,
-      "team_defensive_rebounds_per_game": 31.11
+      "pace_proxy": 96.97,
+      "defensive_rating_proxy": 116.14,
+      "opponent_missed_fg_per_game": 43.67,
+      "opponent_offensive_rebounds_per_game": 11.67,
+      "team_defensive_rebounds_per_game": 29.56
     },
     "BOS": {
-      "games": 9,
-      "pace_proxy": 97.07,
-      "defensive_rating_proxy": 103.41,
-      "opponent_missed_fg_per_game": 48.11,
-      "opponent_offensive_rebounds_per_game": 10.67,
-      "team_defensive_rebounds_per_game": 32.67
+      "games": 10,
+      "pace_proxy": 98.02,
+      "defensive_rating_proxy": 103.76,
+      "opponent_missed_fg_per_game": 48.7,
+      "opponent_offensive_rebounds_per_game": 11.2,
+      "team_defensive_rebounds_per_game": 32.7
     },
     "CHA": {
       "games": 8,
-      "pace_proxy": 93.71,
-      "defensive_rating_proxy": 113.81,
-      "opponent_missed_fg_per_game": 42.25,
-      "opponent_offensive_rebounds_per_game": 9.88,
-      "team_defensive_rebounds_per_game": 29.25
+      "pace_proxy": 94.17,
+      "defensive_rating_proxy": 110.43,
+      "opponent_missed_fg_per_game": 44.38,
+      "opponent_offensive_rebounds_per_game": 10.12,
+      "team_defensive_rebounds_per_game": 30.88
     },
     "CHI": {
       "games": 8,
-      "pace_proxy": 97.74,
-      "defensive_rating_proxy": 114.58,
-      "opponent_missed_fg_per_game": 47.0,
-      "opponent_offensive_rebounds_per_game": 12.5,
-      "team_defensive_rebounds_per_game": 29.5
+      "pace_proxy": 99.73,
+      "defensive_rating_proxy": 111.34,
+      "opponent_missed_fg_per_game": 47.38,
+      "opponent_offensive_rebounds_per_game": 11.38,
+      "team_defensive_rebounds_per_game": 31.38
     },
     "CLE": {
       "games": 8,
-      "pace_proxy": 100.47,
-      "defensive_rating_proxy": 119.89,
-      "opponent_missed_fg_per_game": 41.88,
-      "opponent_offensive_rebounds_per_game": 10.5,
-      "team_defensive_rebounds_per_game": 27.62
+      "pace_proxy": 100.54,
+      "defensive_rating_proxy": 118.66,
+      "opponent_missed_fg_per_game": 42.25,
+      "opponent_offensive_rebounds_per_game": 10.38,
+      "team_defensive_rebounds_per_game": 28.0
     },
     "DAL": {
-      "games": 6,
-      "pace_proxy": 100.03,
-      "defensive_rating_proxy": 111.09,
-      "opponent_missed_fg_per_game": 47.33,
-      "opponent_offensive_rebounds_per_game": 13.0,
-      "team_defensive_rebounds_per_game": 29.67
+      "games": 7,
+      "pace_proxy": 99.34,
+      "defensive_rating_proxy": 112.93,
+      "opponent_missed_fg_per_game": 47.29,
+      "opponent_offensive_rebounds_per_game": 13.29,
+      "team_defensive_rebounds_per_game": 28.86
     },
     "DEN": {
       "games": 8,
@@ -250,180 +250,180 @@
       "team_defensive_rebounds_per_game": 31.12
     },
     "DET": {
-      "games": 8,
-      "pace_proxy": 96.85,
-      "defensive_rating_proxy": 107.82,
+      "games": 9,
+      "pace_proxy": 96.93,
+      "defensive_rating_proxy": 109.52,
       "opponent_missed_fg_per_game": 45.0,
-      "opponent_offensive_rebounds_per_game": 13.12,
-      "team_defensive_rebounds_per_game": 27.0
+      "opponent_offensive_rebounds_per_game": 13.22,
+      "team_defensive_rebounds_per_game": 27.22
     },
     "GS": {
       "games": 8,
-      "pace_proxy": 101.79,
-      "defensive_rating_proxy": 113.04,
-      "opponent_missed_fg_per_game": 45.38,
-      "opponent_offensive_rebounds_per_game": 9.88,
-      "team_defensive_rebounds_per_game": 31.75
+      "pace_proxy": 101.81,
+      "defensive_rating_proxy": 115.36,
+      "opponent_missed_fg_per_game": 43.38,
+      "opponent_offensive_rebounds_per_game": 8.88,
+      "team_defensive_rebounds_per_game": 31.38
     },
     "HOU": {
       "games": 8,
-      "pace_proxy": 98.94,
-      "defensive_rating_proxy": 109.49,
-      "opponent_missed_fg_per_game": 48.38,
-      "opponent_offensive_rebounds_per_game": 10.75,
-      "team_defensive_rebounds_per_game": 32.5
+      "pace_proxy": 99.84,
+      "defensive_rating_proxy": 109.4,
+      "opponent_missed_fg_per_game": 48.75,
+      "opponent_offensive_rebounds_per_game": 11.12,
+      "team_defensive_rebounds_per_game": 32.88
     },
     "IND": {
-      "games": 7,
-      "pace_proxy": 99.94,
-      "defensive_rating_proxy": 109.92,
-      "opponent_missed_fg_per_game": 45.43,
-      "opponent_offensive_rebounds_per_game": 9.57,
-      "team_defensive_rebounds_per_game": 31.57
+      "games": 8,
+      "pace_proxy": 100.12,
+      "defensive_rating_proxy": 109.25,
+      "opponent_missed_fg_per_game": 45.88,
+      "opponent_offensive_rebounds_per_game": 9.88,
+      "team_defensive_rebounds_per_game": 31.75
     },
     "LAC": {
       "games": 8,
-      "pace_proxy": 100.27,
-      "defensive_rating_proxy": 110.37,
-      "opponent_missed_fg_per_game": 47.25,
-      "opponent_offensive_rebounds_per_game": 12.12,
-      "team_defensive_rebounds_per_game": 32.88
+      "pace_proxy": 99.71,
+      "defensive_rating_proxy": 110.23,
+      "opponent_missed_fg_per_game": 47.0,
+      "opponent_offensive_rebounds_per_game": 13.12,
+      "team_defensive_rebounds_per_game": 32.0
     },
     "LAL": {
-      "games": 7,
-      "pace_proxy": 100.07,
-      "defensive_rating_proxy": 108.82,
-      "opponent_missed_fg_per_game": 46.43,
-      "opponent_offensive_rebounds_per_game": 13.29,
-      "team_defensive_rebounds_per_game": 30.57
+      "games": 8,
+      "pace_proxy": 100.39,
+      "defensive_rating_proxy": 109.58,
+      "opponent_missed_fg_per_game": 46.5,
+      "opponent_offensive_rebounds_per_game": 13.12,
+      "team_defensive_rebounds_per_game": 30.88
     },
     "MEM": {
       "games": 9,
-      "pace_proxy": 96.96,
-      "defensive_rating_proxy": 107.42,
-      "opponent_missed_fg_per_game": 46.89,
-      "opponent_offensive_rebounds_per_game": 11.0,
-      "team_defensive_rebounds_per_game": 33.44
+      "pace_proxy": 97.69,
+      "defensive_rating_proxy": 107.69,
+      "opponent_missed_fg_per_game": 46.78,
+      "opponent_offensive_rebounds_per_game": 10.67,
+      "team_defensive_rebounds_per_game": 33.11
     },
     "MIA": {
       "games": 9,
-      "pace_proxy": 100.78,
-      "defensive_rating_proxy": 110.36,
-      "opponent_missed_fg_per_game": 48.44,
-      "opponent_offensive_rebounds_per_game": 12.33,
-      "team_defensive_rebounds_per_game": 31.56
+      "pace_proxy": 101.59,
+      "defensive_rating_proxy": 109.67,
+      "opponent_missed_fg_per_game": 49.0,
+      "opponent_offensive_rebounds_per_game": 12.44,
+      "team_defensive_rebounds_per_game": 31.78
     },
     "MIL": {
       "games": 9,
-      "pace_proxy": 99.82,
-      "defensive_rating_proxy": 119.79,
-      "opponent_missed_fg_per_game": 48.44,
-      "opponent_offensive_rebounds_per_game": 12.0,
-      "team_defensive_rebounds_per_game": 33.22
+      "pace_proxy": 100.52,
+      "defensive_rating_proxy": 121.0,
+      "opponent_missed_fg_per_game": 47.11,
+      "opponent_offensive_rebounds_per_game": 11.67,
+      "team_defensive_rebounds_per_game": 32.67
     },
     "MIN": {
       "games": 9,
-      "pace_proxy": 100.48,
-      "defensive_rating_proxy": 109.67,
-      "opponent_missed_fg_per_game": 48.33,
+      "pace_proxy": 100.75,
+      "defensive_rating_proxy": 111.01,
+      "opponent_missed_fg_per_game": 47.78,
       "opponent_offensive_rebounds_per_game": 11.78,
-      "team_defensive_rebounds_per_game": 32.33
+      "team_defensive_rebounds_per_game": 31.44
     },
     "NO": {
-      "games": 8,
-      "pace_proxy": 103.7,
-      "defensive_rating_proxy": 109.89,
-      "opponent_missed_fg_per_game": 49.62,
-      "opponent_offensive_rebounds_per_game": 14.12,
-      "team_defensive_rebounds_per_game": 31.62
+      "games": 9,
+      "pace_proxy": 103.01,
+      "defensive_rating_proxy": 110.67,
+      "opponent_missed_fg_per_game": 48.78,
+      "opponent_offensive_rebounds_per_game": 13.56,
+      "team_defensive_rebounds_per_game": 31.0
     },
     "NY": {
       "games": 9,
       "pace_proxy": 98.85,
-      "defensive_rating_proxy": 113.31,
-      "opponent_missed_fg_per_game": 48.44,
-      "opponent_offensive_rebounds_per_game": 12.44,
-      "team_defensive_rebounds_per_game": 31.22
+      "defensive_rating_proxy": 114.56,
+      "opponent_missed_fg_per_game": 47.56,
+      "opponent_offensive_rebounds_per_game": 12.22,
+      "team_defensive_rebounds_per_game": 31.11
     },
     "OKC": {
       "games": 7,
-      "pace_proxy": 98.06,
-      "defensive_rating_proxy": 114.04,
-      "opponent_missed_fg_per_game": 48.29,
+      "pace_proxy": 98.41,
+      "defensive_rating_proxy": 112.12,
+      "opponent_missed_fg_per_game": 48.57,
       "opponent_offensive_rebounds_per_game": 12.71,
-      "team_defensive_rebounds_per_game": 31.43
+      "team_defensive_rebounds_per_game": 31.71
     },
     "ORL": {
-      "games": 7,
-      "pace_proxy": 95.03,
-      "defensive_rating_proxy": 105.29,
-      "opponent_missed_fg_per_game": 47.43,
-      "opponent_offensive_rebounds_per_game": 10.29,
-      "team_defensive_rebounds_per_game": 34.71
+      "games": 8,
+      "pace_proxy": 95.4,
+      "defensive_rating_proxy": 108.71,
+      "opponent_missed_fg_per_game": 46.75,
+      "opponent_offensive_rebounds_per_game": 10.38,
+      "team_defensive_rebounds_per_game": 33.75
     },
     "PHI": {
-      "games": 9,
-      "pace_proxy": 97.02,
-      "defensive_rating_proxy": 113.64,
-      "opponent_missed_fg_per_game": 44.78,
-      "opponent_offensive_rebounds_per_game": 11.33,
-      "team_defensive_rebounds_per_game": 29.67
+      "games": 8,
+      "pace_proxy": 97.09,
+      "defensive_rating_proxy": 114.37,
+      "opponent_missed_fg_per_game": 44.5,
+      "opponent_offensive_rebounds_per_game": 11.25,
+      "team_defensive_rebounds_per_game": 29.5
     },
     "PHX": {
       "games": 9,
-      "pace_proxy": 97.41,
-      "defensive_rating_proxy": 117.32,
-      "opponent_missed_fg_per_game": 45.44,
-      "opponent_offensive_rebounds_per_game": 13.0,
-      "team_defensive_rebounds_per_game": 29.0
+      "pace_proxy": 97.49,
+      "defensive_rating_proxy": 116.31,
+      "opponent_missed_fg_per_game": 45.67,
+      "opponent_offensive_rebounds_per_game": 12.33,
+      "team_defensive_rebounds_per_game": 29.67
     },
     "POR": {
-      "games": 9,
-      "pace_proxy": 101.91,
-      "defensive_rating_proxy": 109.9,
-      "opponent_missed_fg_per_game": 49.22,
-      "opponent_offensive_rebounds_per_game": 12.11,
-      "team_defensive_rebounds_per_game": 33.22
+      "games": 8,
+      "pace_proxy": 102.0,
+      "defensive_rating_proxy": 109.93,
+      "opponent_missed_fg_per_game": 49.0,
+      "opponent_offensive_rebounds_per_game": 11.88,
+      "team_defensive_rebounds_per_game": 32.88
     },
     "SA": {
       "games": 10,
-      "pace_proxy": 100.43,
-      "defensive_rating_proxy": 107.88,
-      "opponent_missed_fg_per_game": 50.8,
-      "opponent_offensive_rebounds_per_game": 11.9,
-      "team_defensive_rebounds_per_game": 35.4
+      "pace_proxy": 99.93,
+      "defensive_rating_proxy": 106.08,
+      "opponent_missed_fg_per_game": 50.0,
+      "opponent_offensive_rebounds_per_game": 11.6,
+      "team_defensive_rebounds_per_game": 34.7
     },
     "SAC": {
       "games": 7,
-      "pace_proxy": 101.11,
-      "defensive_rating_proxy": 115.5,
-      "opponent_missed_fg_per_game": 45.0,
-      "opponent_offensive_rebounds_per_game": 11.86,
-      "team_defensive_rebounds_per_game": 29.71
+      "pace_proxy": 101.31,
+      "defensive_rating_proxy": 113.02,
+      "opponent_missed_fg_per_game": 45.86,
+      "opponent_offensive_rebounds_per_game": 12.0,
+      "team_defensive_rebounds_per_game": 30.71
     },
     "TOR": {
-      "games": 8,
-      "pace_proxy": 98.0,
-      "defensive_rating_proxy": 114.73,
-      "opponent_missed_fg_per_game": 40.75,
-      "opponent_offensive_rebounds_per_game": 10.12,
-      "team_defensive_rebounds_per_game": 28.0
+      "games": 9,
+      "pace_proxy": 97.91,
+      "defensive_rating_proxy": 114.1,
+      "opponent_missed_fg_per_game": 41.78,
+      "opponent_offensive_rebounds_per_game": 10.67,
+      "team_defensive_rebounds_per_game": 27.89
     },
     "UTAH": {
-      "games": 8,
-      "pace_proxy": 104.0,
-      "defensive_rating_proxy": 112.56,
-      "opponent_missed_fg_per_game": 48.38,
-      "opponent_offensive_rebounds_per_game": 12.25,
-      "team_defensive_rebounds_per_game": 31.88
+      "games": 9,
+      "pace_proxy": 104.22,
+      "defensive_rating_proxy": 113.79,
+      "opponent_missed_fg_per_game": 47.67,
+      "opponent_offensive_rebounds_per_game": 12.0,
+      "team_defensive_rebounds_per_game": 31.33
     },
     "WSH": {
-      "games": 7,
-      "pace_proxy": 96.85,
-      "defensive_rating_proxy": 118.69,
-      "opponent_missed_fg_per_game": 46.86,
-      "opponent_offensive_rebounds_per_game": 11.71,
-      "team_defensive_rebounds_per_game": 32.86
+      "games": 8,
+      "pace_proxy": 98.07,
+      "defensive_rating_proxy": 117.81,
+      "opponent_missed_fg_per_game": 46.25,
+      "opponent_offensive_rebounds_per_game": 12.0,
+      "team_defensive_rebounds_per_game": 32.25
     }
   },
   "errors": [],
